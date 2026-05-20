@@ -27,7 +27,6 @@ p {
     
 }
 
-/* --- CORREÇÃO NA IMAGEM --- */
 img {
     width: 190px;
     display: block;     /* Transforma em bloco */
@@ -35,7 +34,7 @@ img {
     padding: 15px;
 }
 
-/* --- CORREÇÃO NO LINK/BOTÃO --- */
+
 a {
     font-family: 'Tahoma', sans-serif;
     font-size: 14px;
@@ -45,10 +44,10 @@ a {
     color: #f5f5f5;
     
     display: block;     /* Transforma em bloco para aceitar largura e margem */
-    width: 200px;       /* Largura do botão (pode ajustar como preferir) */
+    width: 200px;       /* Largura do botão  */
     margin: 0 auto;     /* Centraliza o botão na tela */
-    padding: 10px 30px;    /* Dá "corpo" ao botão (espaçamento interno) */
-    border-radius: 25px; /* Arredonda as bordas para ficar igual à imagem anterior */
+    padding: 10px 30px;    /* Dá "corpo" ao botão  */
+    border-radius: 25px; /* Arredonda as bordas  */
 }
 
 h1 {
